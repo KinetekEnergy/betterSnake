@@ -59,7 +59,7 @@
         },
         BULLET: {
             SPEED: 2,         // bullet speed
-            AMMO_PER_FOOD: 3, // the number of bullets each cookie gives
+            AMMO_PER_FOOD: 1, // the number of bullets each cookie gives
         },
     };
 
